@@ -67,15 +67,6 @@
 
 ---
 
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?FabioCirilo&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?FabioCirilo&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## ⚡ Curiosidades
 
 - 💡 Sempre fascinado por tecnologia, desde 2018
